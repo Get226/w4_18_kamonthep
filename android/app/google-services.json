@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "878681793552",
+    "project_id": "w4-kamonthep",
+    "storage_bucket": "w4-kamonthep.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:878681793552:android:b4eda1396066de2b599695",
+        "android_client_info": {
+          "package_name": "com.example.w4_18_kamonthep"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBmGSJr0H7xIvlA12nMKq_HfDqovBojaXg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
